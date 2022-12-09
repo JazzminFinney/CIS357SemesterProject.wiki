@@ -22,10 +22,9 @@ Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftU
 ### Now we are going to add our images for this application in the Assets folder. 
 Click you assets folder, and add two folders inside. One named "SlotsGameAssets" and "WarGameAssets" This is how we populated images for the slots machine and card game.
 You can find images of slots icons online, these are the images we used for our three fruits inside the SlotsGameAssets folder :
-![cherry](https://user-images.githubuserco
-![apple](https://user-images.githubusercontent.com/114160320/206813123-0e7c23f4-43ba-4b8f-b479-0636b341d003.png)
-ntent.com/114160320/206813065-061be3be-b468-4964-92ab-11d7bf6f6386.png)
-![star](https://user-images.githubusercontent.com/114160320/206813139-c44374ab-9509-4eed-ac0d-5aa33b37d2a5.png)
+apple.png
+![apple](https://user-images.githubusercontent.com/114160320/206813274-7ef13466-c17d-4fac-9d40-5da794bd2c7c.png)
+
 
 
 
