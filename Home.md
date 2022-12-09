@@ -19,6 +19,10 @@ Next, Add the WarModalView. Select the Views folder, click File > New > SwiftUI 
 Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsModalView"
 ### Your Folder Tree Should Now Look Like This: 
 <img width="259" alt="Screen Shot 2022-12-09 at 6 42 46 PM" src="https://user-images.githubusercontent.com/114160320/206812746-5c9caa5d-d12d-45c0-92bd-fa84980d26ce.png">
+
+
+
+
 ### Now we are going to add our images for this application in the Assets folder. 
 Click you assets folder, and add two folders inside. One named "SlotsGameAssets" and "WarGameAssets" This is how we populated images for the slots machine and card game.
 You can find images of slots icons online, for example, these are the images we used for our three fruits inside the SlotsGameAssets folder :
