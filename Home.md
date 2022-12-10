@@ -54,6 +54,9 @@ Lastly, for the Assets, add an icon image for a chest, and an icon image for Pok
 ### Time to edit the EditProfileView view. But first add a file to the Models folder.
 Click Models, Select File > New > SwiftFile and name it "EditProfileModel"
 Delete prepopulated code and use this:
+
+
+
 `import Combine`
 
 `final class test:ObservableObject {`
