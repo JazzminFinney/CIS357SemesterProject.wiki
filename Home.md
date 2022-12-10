@@ -1,13 +1,13 @@
 # Using Swift UI to Create an App
 
 ## Overview
-For our project, we focused on learning SwiftUI. Specifically, we created a Game Lobby App using SwiftUI and within this app we showcase a user profile page, two common games, instructions for those games, and a leaderboard containing populated data.
+For our project, we focused on learning SwiftUI. Specifically, we created a Game Lobby App using SwiftUI and within this app, we showcase a user profile page, two common games, instructions for those games, and a leaderboard containing populated data.
 
 ## Getting Started
 The Game Lobby app was built using Xcode version 14.1 and our project was always run on an iPhone 14 Pro. If you have worked with Swift in the past, you will notice in the step-by-step instructions below that you will be selecting “SwiftUI” instead of “Storyboard” when creating your new Xcode project. It is important to note that your Mac should be running macOS Monterey or later in order to preview and interact with views from the canvas in Xcode. 
 
 ## Step-By-Step Instructions
-To begin this project we created a Swift app by opening Xcode, selecting "Create new project" and then selecting "App" On the next screen, select the dropdown menu and selecting "SwiftUI" 
+To begin this project we created a Swift app by opening Xcode, selecting "Create new project" and then selecting "App" On the next screen, select the dropdown menu and select "SwiftUI" 
 <img width="486" alt="Screen Shot 2022-12-09 at 5 55 48 PM" src="https://user-images.githubusercontent.com/114160320/206808693-3dcc9d57-6cc5-4f88-9434-e357370a44fc.png">
 ### Getting started with the Swift application
 To stay organized, delete both test folders and their contents. 
@@ -908,6 +908,9 @@ struct LeaderboardView: View {
 
 
 ## Conclusion
+In this tutorial, we walked through some of the most important SwiftUI features such as creating different views for the war game, slots game, their respective modal views that show the instructions, profile view, and leaderboard view. We also covered some key distinctions associated with SwiftUI such as how the stacks work and the variables in regard to @Binding and @State.
+
+Additionally, the leaderboard could be further developed by integrating both Firebase and CocoaPods which would allow data to be saved, stored, and secured. By integrating these third-party components with the app, the user would then be able to actually see how they rank up against other individuals. 
 
 ## See Also
 * [SwiftUI Tutorials by Apple](https://developer.apple.com/tutorials/swiftui)
