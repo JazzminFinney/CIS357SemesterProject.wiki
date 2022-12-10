@@ -36,7 +36,7 @@ Your project folders should look like the following image below.
 
 ### Add Images to the Assets Folder 
 Click your assets folder, and add three folders inside. They should be named "SlotsGameAssets", "WarGameAssets", and "Avatar Icons". This is how we populated images for the slot machine and the card game known as war.
-You can find images of slots icons online, for example, these are the images we used for our three fruits inside the SlotsGameAssets folder :
+You can find images of slots icons online, for example, these are the images we used for our three icons inside the SlotsGameAssets folder :
 <br/>
 <img width="69" alt="Screen Shot 2022-12-09 at 6 50 43 PM" src="https://user-images.githubusercontent.com/114160320/206813320-e7161612-f6da-449d-9849-a358093672ca.png">
 <img width="72" alt="Screen Shot 2022-12-09 at 6 50 53 PM" src="https://user-images.githubusercontent.com/114160320/206813331-556e0086-f5ec-4ad9-abbf-e3f5b438abc1.png">
@@ -531,7 +531,7 @@ struct SlotsGameView_Previews: PreviewProvider {
 
 
 ### Now we are going to add our instructions modal for the War game
-Navigate to the WarModalView file. The View is accessed inside the WarGameView by clicking on the information icon. Modals are shown by calling the sheet() modifier on a view. The sheet() modifier takes a isPresented binding. This can be seen in the WarGameView Vstack. You see in the code below, the informatin modal is again accessing the "background" image that you put into your assets folder, so make sure you have it labelled background. 
+Navigate to the WarModalView file. The View is accessed inside the WarGameView by clicking on the information icon. Modals are shown by calling the sheet() modifier on a view. The sheet() modifier takes a isPresented binding. This can be seen in the WarGameView Vstack. You see in the code below, the information modal is again accessing the "background" image that you put into your assets folder, so make sure you have it labeled background. 
 **Replace all code in the file with the following code**
 
 import SwiftUI
