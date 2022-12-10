@@ -51,19 +51,18 @@ You can find images for the WarGameFolder online as well. You will need a 2 of c
 ### Add Color Sets in Assets Folder 
 Now, you can add color sets in the assets folder. One named P1 and one named Color. These color sets can be created by JSON folders.
 
-**Lastly, you need a background image for the WarGameAssets Folder Save so this image and add it to your WarGameFolder named background.png**
+You also need a background image for the WarGameAssets Folder so save this image and add it to your WarGameFolder named background.png
 ![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
 
-
-
-
 Lastly, for the Assets, add an icon image for a chest (chest.png), an image for a tank (tank.png), and an icon image for Poker (named poker-cards.png).
-### Now we're going to go to our EditProfileView and populate the code for users to edit their profile. 
 
-### Time to edit the EditProfileView view. But first add a file to the Models folder.
-Click Models, Select File > New > SwiftFile and name it "EditProfileModel"
-Delete pre-populated code and use this:
+### Allow User to Edit Their Profile
+Now we're going to go to our EditProfileModel and populate the code for the user to edit their profile. 
 
+But first, add a file to the Models folder.
+Click Models, Select File > New > SwiftFile and name it "EditProfileModel".
+
+Delete pre-populated code and instead use this:
 
 `import Combine`
 
@@ -72,7 +71,9 @@ Delete pre-populated code and use this:
     `@Published var var2:String = ""`
 `}`
 
-### Now navigate to the EditProfileView in the Views folder. 
+### Populate the Code for EditProfileView
+Now navigate to the EditProfileView in the Views folder. 
+
 Delete all contents in the code and add the following:
 
 import SwiftUI
@@ -117,7 +118,6 @@ struct EditProfileView: View {
                         Text("Weasel").tag("weasel")
                         Text("Puffer Fish").tag("puffer-fish")
                         Text("Snake").tag("snake")
-                        //Text("Deafult").tag("user1")
                     }).padding(.bottom, 10.0)
                 
                 Spacer()
@@ -173,9 +173,8 @@ struct EditProfileView: View {
 `}`
 
 
+The above code organizes the profile view into a Vertical stack inside a ZStack. The Binding functionality of SwiftUI allows users to pass these values across the screen, in this case, profile photo, bio, status, and name are all passed from the EditProfileView to the MainContent view through their binding. You see in the last section struct EditProfileView_Previews: the EditProfileView contains those values to be passed. 
 
-
-the above code organizes the profile view into a Vertical stack inside a ZStack. The Binding functionality of SwiftUI allows users to pass these values across the screen, in this case, profile photo, bio, status, and name are all passed from the EditProfileView to the MainContent view through their binding. You see in the last section struct EditProfileView_Previews: the EditProfileView contains those values to be passed. 
 ### Now navigate to your ContentView main view inside your Views folder.
 delete the code and replace with the following:
 
