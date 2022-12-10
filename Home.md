@@ -51,7 +51,7 @@ One named P1 and one named Color. These color sets can be created by json folder
 
 
 
-Lastly, for the Assets, add an icon image for a chest, and an icon image for Poker.
+Lastly, for the Assets, add an icon image for a chest (chest.png), an image for a tank (tank.png), and an icon image for Poker (named poker-cards.png).
 ### Now we're going to go to our EditProfileView and populate the code for users to edit their profile. 
 
 ### Time to edit the EditProfileView view. But first add a file to the Models folder.
@@ -526,7 +526,7 @@ struct SlotsGameView_Previews: PreviewProvider {
 
 
 ### Now we are going to add our instructions modal for the War game
-Navigate to the WarModalView file.
+Navigate to the WarModalView file. The View is accessed inside the WarGameView by clicking on the information icon. Modals are shown by calling the sheet() modifier on a view. The sheet() modifier takes a isPresented binding. This can be seen in the WarGameView Vstack. You see in the code below, the informatin modal is again accessing the "background" image that you put into your assets folder, so make sure you have it labelled background. 
 **Replace all code in the file with the following code**
 
 import SwiftUI
