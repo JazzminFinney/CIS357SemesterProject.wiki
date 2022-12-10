@@ -907,5 +907,7 @@ struct LeaderboardView: View {
 ## Conclusion
 
 ## See Also
-* [Swift UI Tutorials by Apple](https://developer.apple.com/tutorials/swiftui)
-* [Firebase Quickstart](https://firebase.google.com/docs/firestore/quickstart)
+* [SwiftUI Tutorials by Apple](https://developer.apple.com/tutorials/swiftui)
+* [SwiftUI Documentation](https://developer.apple.com/documentation/swiftui)
+* [SwiftUI WWWDC22 Videos](https://developer.apple.com/videos/)
+* [SwiftUI Developer Forums](https://developer.apple.com/forums/tags/swiftui/)
