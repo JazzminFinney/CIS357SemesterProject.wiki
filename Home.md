@@ -36,12 +36,14 @@ Your project folders should look like the following image below.
 
 ### Add Images to the Assets Folder 
 Click your assets folder, and add three folders inside. They should be named "SlotsGameAssets", "WarGameAssets", and "Avatar Icons". This is how we populated images for the slot machine and the card game known as war.
-You can find images of slots icons online, for example, these are the images we used for our three icons inside the SlotsGameAssets folder :
+You can find images of slots icons online, for example, these are the images we used for our three icons inside the SlotsGameAssets folder:
 <br/>
 <img width="69" alt="Screen Shot 2022-12-09 at 6 50 43 PM" src="https://user-images.githubusercontent.com/114160320/206813320-e7161612-f6da-449d-9849-a358093672ca.png">
 <img width="72" alt="Screen Shot 2022-12-09 at 6 50 53 PM" src="https://user-images.githubusercontent.com/114160320/206813331-556e0086-f5ec-4ad9-abbf-e3f5b438abc1.png">
 <img width="88" alt="Screen Shot 2022-12-09 at 6 51 03 PM" src="https://user-images.githubusercontent.com/114160320/206813348-a2b93d49-7e30-4f6d-b6d4-3b72ab41441a.png">
-### You can find images for the Avatar Icons folder online. For example, we used some of these:
+
+### Add Avatar Icons
+You can find images for the Avatar Icons folder online. For example, we used some of these:
 <img width="95" alt="Screen Shot 2022-12-09 at 6 55 14 PM" src="https://user-images.githubusercontent.com/114160320/206813658-f1c7d0f6-baf8-4512-8a1f-cc2b3e6260ef.png">
 <img width="110" alt="Screen Shot 2022-12-09 at 6 55 22 PM" src="https://user-images.githubusercontent.com/114160320/206813667-a226459d-71c6-45c7-af10-ff85656139cb.png">
 
@@ -175,8 +177,9 @@ struct EditProfileView: View {
 
 The above code organizes the profile view into a Vertical stack inside a ZStack. The Binding functionality of SwiftUI allows users to pass these values across the screen, in this case, profile photo, bio, status, and name are all passed from the EditProfileView to the MainContent view through their binding. You see in the last section struct EditProfileView_Previews: the EditProfileView contains those values to be passed. 
 
-### Now navigate to your ContentView main view inside your Views folder.
-delete the code and replace with the following:
+### Populate the code for ContentView
+Now navigate to your ContentView main view inside your Views folder.
+Delete the code and replace it with the following:
 
 import SwiftUI
 
@@ -314,10 +317,11 @@ struct ContentView: View {
     `}`
 `}`
 
-### Now we need to populate the WarGame view
-This is where our images for your cards in your assets folder will be displayed and functionality to play against the computer is put. In this functionality, the player outputs a random card, and so does the computer. If the players card is higher than the computers, the player gets a token. This token count is kept track of using the '@Binding var playerToken:' Int variable. This is another example of SwiftUI methodology to use binding and State to pass across screens.
+### Populate the code for WarGameView
+This is where our images for your cards in your assets folder will be displayed and functionality to play against the computer is put. In this functionality, the player outputs a random card, and so does the computer. If the player's card is higher than the computer's, the player gets a token. This token count is kept track of using the '@Binding var playerToken:' Int variable. This is another example of SwiftUI methodology to use binding and State to pass across screens.
 
 Again, the code is displayed inside a VStack inside of a Zstack.
+
 **Delete the current contents of the file and add the following code**
 
 import SwiftUI
@@ -418,13 +422,15 @@ struct WarGameView: View {
     `}`
 `}`
 
-### Next Navigate to the SlotsGameView file in the Views folder
+### Populate the code for SlotsGameView
+Next, Navigate to the SlotsGameView file in the Views folder.
+
 This code populates the images for the slots with the images you chose for your fruit icons in your assets folder. **Make sure that the names of the files for your fruit images match the names referenced in the code to follow.**
 You see in this view that the tokens are tracked here as well. This is again through the binding method of SwiftUI. @Binding var playerToken: Int
 
-In this slots game, the computer randomizes which fruits are outputted on the screen, like a normal slots game at the casino. If you get three in a row, you get two tokens. Those tokens are then passed along and added to your main ContentView. 
+In this slots game, the computer randomizes which fruits are outputted on the screen, like in a normal slot game at the casino. If you get three in a row, you get two tokens. Those tokens are then passed along and added to your main ContentView. 
 
-**Remove current code in the SlotsGameView and replace it with the following**
+**Remove the current code in the SlotsGameView and replace it with the following**
 
 //
 //  SlotsGameView.swift
@@ -530,8 +536,10 @@ struct SlotsGameView_Previews: PreviewProvider {
 }
 
 
-### Now we are going to add our instructions modal for the War game
-Navigate to the WarModalView file. The View is accessed inside the WarGameView by clicking on the information icon. Modals are shown by calling the sheet() modifier on a view. The sheet() modifier takes a isPresented binding. This can be seen in the WarGameView Vstack. You see in the code below, the information modal is again accessing the "background" image that you put into your assets folder, so make sure you have it labeled background. 
+### Add Instructions for War Game
+Now we are going to add our instructions modal for the War game.
+Navigate to the WarModalView file. The View is accessed inside the WarGameView by clicking on the information icon. Modals are shown by calling the sheet() modifier on a view. The sheet() modifier takes an isPresented binding. This can be seen in the WarGameView VStack. You see in the code below, the information modal is again accessing the "background" image that you put into your assets folder, so make sure you have it labeled background. 
+
 **Replace all code in the file with the following code**
 
 import SwiftUI
@@ -603,8 +611,6 @@ struct WarModalView: View {
         }
     }
 }
-
-
 
 ### Now we are going to add our instructions modal for the Slots game
 Navigate to the SlotsModalView file.
