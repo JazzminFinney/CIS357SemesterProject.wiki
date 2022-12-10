@@ -9,7 +9,7 @@ The Game Lobby app was built using Xcode version 14.1 and our project was always
 ## Step-By-Step Instructions
 To begin this project we created a Swift app by opening Xcode, selecting "Create new project" and then selecting "App". On the next screen, select the dropdown menu and select "SwiftUI" 
 
-<img width="486" alt="Screen Shot 2022-12-09 at 5 55 48 PM" src="https://user-images.githubusercontent.com/114160320/206808693-3dcc9d57-6cc5-4f88-9434-e357370a44fc.png">
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/90477934/206826814-308a874b-5586-4d66-9cc1-df0142d293ca.png">
 
 ### Organize the Project in Folders
 To stay organized, delete both test folders and their contents. 
