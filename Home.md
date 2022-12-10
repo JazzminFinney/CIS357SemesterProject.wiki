@@ -177,7 +177,7 @@ struct EditProfileView: View {
 
 The above code organizes the profile view into a Vertical stack inside a ZStack. The Binding functionality of SwiftUI allows users to pass these values across the screen, in this case, profile photo, bio, status, and name are all passed from the EditProfileView to the MainContent view through their binding. You see in the last section struct EditProfileView_Previews: the EditProfileView contains those values to be passed. 
 
-### Populate the code for ContentView
+### Populate the Code for ContentView
 Now navigate to your ContentView main view inside your Views folder.
 Delete the code and replace it with the following:
 
@@ -317,7 +317,7 @@ struct ContentView: View {
     `}`
 `}`
 
-### Populate the code for WarGameView
+### Populate the Code for WarGameView
 This is where our images for your cards in your assets folder will be displayed and functionality to play against the computer is put. In this functionality, the player outputs a random card, and so does the computer. If the player's card is higher than the computer's, the player gets a token. This token count is kept track of using the '@Binding var playerToken:' Int variable. This is another example of SwiftUI methodology to use binding and State to pass across screens.
 
 Again, the code is displayed inside a VStack inside of a Zstack.
@@ -422,7 +422,7 @@ struct WarGameView: View {
     `}`
 `}`
 
-### Populate the code for SlotsGameView
+### Populate the Code for SlotsGameView
 Next, Navigate to the SlotsGameView file in the Views folder.
 
 This code populates the images for the slots with the images you chose for your fruit icons in your assets folder. **Make sure that the names of the files for your fruit images match the names referenced in the code to follow.**
@@ -612,8 +612,10 @@ struct WarModalView: View {
     }
 }
 
-### Now we are going to add our instructions modal for the Slots game
+### Add Instructions for the Slots Game
+Now we are going to add our instructions modal for the Slots game.
 Navigate to the SlotsModalView file.
+
 **Replace all code in the file with the following code**
 
 import SwiftUI
@@ -684,10 +686,8 @@ struct SlotsModalView_Previews: PreviewProvider {
 }
 
 
-
-
-
-### Lastly, we are going to design out the LeaderboardView
+### Design the Leaderboard View
+Lastly, we are going to design the LeaderboardView.
 Navigate to the LeaderboardView and add the following code: 
 
 import SwiftUI
@@ -900,23 +900,8 @@ struct LeaderboardView: View {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## Conclusion
-In this tutorial, we walked through some of the most important SwiftUI features such as creating different views for the war game, slots game, their respective modal views that show the instructions, profile view, and leaderboard view. We also covered some key distinctions associated with SwiftUI such as how the stacks work and the variables in regard to @Binding and @State.
+In this tutorial, we walked through some of the most important SwiftUI features such as creating different views for the war game and slots game, their respective modal views that show the instructions, profile view, and leaderboard view. We also covered some key distinctions associated with SwiftUI such as how the stacks work and the variables in regard to @Binding and @State.
 
 Additionally, the leaderboard could be further developed by integrating both Firebase and CocoaPods which would allow data to be saved, stored, and secured. By integrating these third-party components with the app, the user would then be able to actually see how they rank up against other individuals. 
 
