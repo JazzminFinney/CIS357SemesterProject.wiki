@@ -2,6 +2,7 @@
 
 ## Overview
 ## Getting Started
+The Game Lobby app was built using Xcode version 14.1 and our project was always run on an iPhone 14 Pro. If you have worked with Swift in the past, you will notice in the step-by-step instructions below that you will be selecting “SwiftUI” instead of “Storyboard” when creating your new Xcode project. It is important to note that your Mac should be running macOS Monterey or later in order to preview and interact with views from the canvas in Xcode. 
 
 ## Step-By-Step Instructions
 To begin this project we created a Swift app by opening Xcode, selecting "Create new project" and then selecting "App" On the next screen, select the dropdown menu and selecting "SwiftUI" 
