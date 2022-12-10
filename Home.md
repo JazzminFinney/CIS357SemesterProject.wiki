@@ -414,10 +414,485 @@ struct WarGameView: View {
 `}`
 
 ### Next Navigate to the SlotsGameView file in the Views folder
-This code populates the images for the slots with the images you chose for your fruit icons in your assets folder. Make sure that the names of the files for your fruits match the names referenced in the code to follow.
+This code populates the images for the slots with the images you chose for your fruit icons in your assets folder. **Make sure that the names of the files for your fruit images match the names referenced in the code to follow.**
 You see in this view that the tokens are tracked here as well. This is again through the binding method of SwiftUI. @Binding var playerToken: Int
 
 In this slots game, the computer randomizes which fruits are outputted on the screen, like a normal slots game at the casino. If you get three in a row, you get two tokens. Those tokens are then passed along and added to your main ContentView. 
+
+**Remove current code in the SlotsGameView and replace it with the following**
+
+//
+//  SlotsGameView.swift
+//  MobileSemesterProject
+//
+//  Created by Jazzmin Finney on 11/28/22.
+//
+
+import SwiftUI
+
+struct SlotsGameView: View {
+    
+    @State var credits = 125
+    @State var slot1 = 1
+    @State var slot2 = 1
+    @State var slot3 = 1
+    @Binding var playerToken: Int
+    @State var modal1 = false
+    @State var gained = 0
+    
+    var body: some View {
+        ZStack{
+            Spacer()
+            VStack(spacing: 20.0) {
+             
+                Image(systemName: "info.circle")
+                    .foregroundColor(.white)
+                    .font(.title)
+                    .padding(.leading, 290.0)
+                    .padding(.bottom, 0.0)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .onTapGesture {
+                        self.modal1.toggle()
+                    }.sheet(isPresented: $modal1){
+                        SlotsModalView()
+                    }
+                Spacer()
+                
+                Image("machine")
+                    .resizable()
+                    .aspectRatio(contentMode: .fill)
+                    .frame(width: 140, height: 140)
+                    .shadow(color: Color.black.opacity(0.25),
+                            radius: 10, x:0, y:10)
+                Spacer()
+                
+                
+                Text("Gained Token: \(gained)")
+                
+                HStack {
+                    
+                    Image("fruit\(slot1)")
+                        .resizable()
+                        .aspectRatio(contentMode: .fit)
+                
+                    Image("fruit\(slot2)")
+                        .resizable()
+                        .aspectRatio(contentMode: .fit)
+                    
+                    Image("fruit\(slot3)")
+                        .resizable()
+                        .aspectRatio(contentMode: .fit)
+                }
+                Spacer()
+                Button("I'm feeling lucky") {
+                    
+                    // Randomize the numbers
+                    slot1 = Int.random(in: 1...3)
+                    slot2 = Int.random(in: 1...3)
+                    slot3 = Int.random(in: 1...3)
+                    
+                    // Update credits based on match or not
+                    if slot1 == slot2 && slot2 == slot3 {
+                        // Match
+                        playerToken += 2
+                        gained += 2
+                    }
+
+                }
+                // Set padding for all edges
+                .padding()
+                // Then adjust the left and right padding to be bigger
+                .padding([.leading, .trailing], 40)
+                .foregroundColor(.white)
+                .background(Color(red: 0.819, green: 0.008, blue: 0.247))
+                .cornerRadius(25)
+                .font(.system(size: 18, weight: .bold, design: .default))
+                Spacer()
+            }
+            Spacer()
+        }
+        .background(Color(red: 0.892, green: 0.309, blue: 0.477))
+       
+    }
+}
+struct SlotsGameView_Previews: PreviewProvider {
+    static var previews: some View {
+        SlotsGameView(
+            playerToken: .constant(0)
+        )
+    }
+}
+
+
+### Now we are going to add our instructions modal for the War game
+Navigate to the WarModalView file.
+**Replace all code in the file with the following code**
+
+import SwiftUI
+
+struct WarModalView: View {
+    var body: some View {
+        
+        ZStack {
+            Image("background").ignoresSafeArea()
+           
+            VStack{
+                Spacer()
+                HStack{
+                    Text("Welcome to War!").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 60.0)
+                    
+                    Image(systemName: "face.smiling")
+                        .foregroundColor(.white)
+                        .font(.system(size:40).bold())
+                        .padding(.bottom, 60.0)
+                    
+                }
+                
+                
+                Text("Here are the insights:").font(.system(size:25).bold())
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding()
+                
+                Text("You will play the ever-iconic card game of War against our state of the art CPUs.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("*To Play - Tap on the dealer's cards to deal the next round.").font(.system(size:25).bold())
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("If you win the hand, a point will be awarded to you. Likewise, if you lose the hand, a point will be awarded to the CPU.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("For every point you win, one (1) token will be added to your chest.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                Spacer()
+            }
+        }
+    }
+    
+    struct WarModalView_Previews: PreviewProvider {
+        static var previews: some View {
+            WarModalView()
+        }
+    }
+}
+
+
+
+### Now we are going to add our instructions modal for the Slots game
+Navigate to the SlotsModalView file.
+**Replace all code in the file with the following code**
+
+import SwiftUI
+
+struct SlotsModalView: View {
+    var body: some View {
+        ZStack {
+            VStack{
+                Spacer()
+                HStack{
+                    Text("Welcome to Slots!").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 60.0)
+                    
+                    Image(systemName: "face.smiling")
+                        .foregroundColor(.white)
+                        .font(.system(size:40).bold())
+                        .padding(.bottom, 60.0)
+                    
+                }
+                
+                
+                Text("Here are the insights:").font(.system(size:25).bold())
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding()
+                
+                Text("Your task is to play the classic Slots machine and try your best at luck.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("*To Play - Tap on the 'I'm feeling Lucky' button to spin the next set.").font(.system(size:25).bold())
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("If you hit three (3) identital icons in a row, two (2) tokens will be added to your chest.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                
+                Text("Your gained tokens will also be shown above the three icons for your current game, but it will reset for each session.").font(.system(size:25))
+                    .foregroundColor(.white)
+                    .shadow(color: Color.black.opacity(0.2),
+                            radius: 10, x:0, y:5)
+                    .padding([.leading, .trailing], 30)
+                    .padding(.bottom, 10.0)
+                Spacer()
+            }
+        }.background(Color(red: 0.892, green: 0.309, blue: 0.477)).ignoresSafeArea()
+    }
+}
+
+struct SlotsModalView_Previews: PreviewProvider {
+    static var previews: some View {
+        SlotsModalView()
+    }
+}
+
+
+
+
+
+### Lastly, we are going to design out the LeaderboardView
+Navigate to the LeaderboardView and add the following code: 
+
+import SwiftUI
+
+struct LeaderboardView: View {
+    
+    @State private var selectedPfp: String = "user1"
+    @State private var nickNameField: String = "player"
+    @State private var pToken: Int = 0
+  
+    
+    var body: some View {
+        ZStack{
+            
+            VStack{
+                HStack{
+                    Text("LEADERBOARD").font(.system(size:35).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 25.0)
+                }
+                
+                
+                HStack{
+                    Text("1.").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    Image("snake")
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .clipped()
+                        .padding()
+                    VStack{
+                        Text("Sammity1999").font(.system(size:25).bold())
+                            .foregroundColor(.white)
+                            .shadow(color: Color.black.opacity(0.2),
+                                    radius: 10, x:0, y:5)
+                        Text("Hi, I'm Sam aka the g..").font(.system(size:15).bold())
+                            .foregroundColor(.white)
+                            .shadow(color: Color.black.opacity(0.2),
+                                    radius: 10, x:0, y:5)
+                            .padding(.bottom, 10.0)
+                    }
+                    
+                    Spacer()
+                    
+                    Text("576").font(.system(size:25).bold()).fontWeight(.heavy).foregroundColor(Color(hue: 0.126, saturation: 0.741, brightness: 0.974))
+                        .shadow(color: Color.black.opacity(0.25),
+                                radius: 10, x:0, y:0)
+                    
+                }
+                
+                HStack{
+                    Text("2.").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    Image("weasel")
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .clipped()
+                        .padding()
+                    VStack{
+                        HStack{
+                            Text("Martín02").font(.system(size:25).bold())
+                                .foregroundColor(.white)
+                                .shadow(color: Color.black.opacity(0.2),
+                                        radius: 10, x:0, y:5)
+                            Spacer()
+                        }
+
+                        Text("Check my twitch @Ma..").font(.system(size:15).bold())
+                            .foregroundColor(.white)
+                            .shadow(color: Color.black.opacity(0.2),
+                                    radius: 10, x:0, y:5)
+                            .padding(.bottom, 10.0)
+                    }
+                    
+                    Spacer()
+                    
+                    Text("334").font(.system(size:25).bold()).fontWeight(.heavy).foregroundColor(Color(hue: 0.126, saturation: 0.741, brightness: 0.974))
+                        .shadow(color: Color.black.opacity(0.25),
+                                radius: 10, x:0, y:0)
+                    
+                }
+                
+                HStack{
+                    Text("3.").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    Image("dog2")
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .clipped()
+                        .padding()
+                    VStack{
+                        HStack{
+                            Text("TopFlank").font(.system(size:25).bold())
+                                .foregroundColor(.white)
+                                .shadow(color: Color.black.opacity(0.2),
+                                        radius: 10, x:0, y:5)
+                            Spacer()
+                        }
+                        HStack{
+                            Text("#1 ranked Hanzo").font(.system(size:15).bold())
+                                .foregroundColor(.white)
+                                .shadow(color: Color.black.opacity(0.2),
+                                        radius: 10, x:0, y:5)
+                                .padding(.bottom, 10.0)
+                            Spacer()
+                        }
+                    }
+                    
+                    Spacer()
+                    
+                    Text("330").font(.system(size:25).bold()).fontWeight(.heavy).foregroundColor(Color(hue: 0.126, saturation: 0.741, brightness: 0.974))
+                        .shadow(color: Color.black.opacity(0.25),
+                                radius: 10, x:0, y:0)
+                    
+                }
+                
+                HStack{
+                    Text("4.").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    Image("user1")
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .clipped()
+                        .padding()
+                    Text("user3645262").font(.system(size:25).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    
+                    Spacer()
+                    
+                    Text("200").font(.system(size:25).bold()).fontWeight(.heavy).foregroundColor(Color(hue: 0.126, saturation: 0.741, brightness: 0.974))
+                        .shadow(color: Color.black.opacity(0.25),
+                                radius: 10, x:0, y:0)
+                    
+                }
+                
+                HStack{
+                    Text("5.").font(.system(size:40).bold())
+                        .foregroundColor(.white)
+                        .shadow(color: Color.black.opacity(0.2),
+                                radius: 10, x:0, y:5)
+                        .padding(.bottom, 10.0)
+                    Image("cat")
+                        .resizable()
+                        .aspectRatio(contentMode: .fill)
+                        .frame(width: 50, height: 50)
+                        .clipShape(Circle())
+                        .clipped()
+                        .padding()
+                    VStack{
+                        Text("Glitzykitty_9").font(.system(size:25).bold())
+                            .foregroundColor(.white)
+                            .shadow(color: Color.black.opacity(0.2),
+                                    radius: 10, x:0, y:5)
+                        Text("14 y/o AHS Cheer! :)").font(.system(size:15).bold())
+                            .foregroundColor(.white)
+                            .shadow(color: Color.black.opacity(0.2),
+                                    radius: 10, x:0, y:5)
+                            .padding(.bottom, 10.0)
+                    }
+                    
+                    Spacer()
+                    
+                    Text("13").font(.system(size:25).bold()).fontWeight(.heavy).foregroundColor(Color(hue: 0.126, saturation: 0.741, brightness: 0.974))
+                        .shadow(color: Color.black.opacity(0.25),
+                                radius: 10, x:0, y:0)
+                    
+                }
+                
+                Spacer()
+                
+                
+                
+            }
+        }.padding()
+            .background(Color(red: 0.892, green: 0.309, blue: 0.477))
+            .shadow(color: Color.black.opacity(0.1),
+                    radius: 10, x:0, y:8)
+        
+    }
+    
+    struct LeaderboardView_Previews: PreviewProvider {
+        static var previews: some View {
+            LeaderboardView()
+        }
+    }
+}
+
+
+
+
+
 
 
 
