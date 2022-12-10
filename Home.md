@@ -39,9 +39,10 @@ You can find images of slots icons online, for example, these are the images we 
 ### You can find images for the Avatar Icons folder online. For example, we used some of these:
 <img width="95" alt="Screen Shot 2022-12-09 at 6 55 14 PM" src="https://user-images.githubusercontent.com/114160320/206813658-f1c7d0f6-baf8-4512-8a1f-cc2b3e6260ef.png">
 <img width="110" alt="Screen Shot 2022-12-09 at 6 55 22 PM" src="https://user-images.githubusercontent.com/114160320/206813667-a226459d-71c6-45c7-af10-ff85656139cb.png">
+
 ### You can find images for the WarGameFolder online as well. You need a 2 of clubs, 3 of diamonds, 4 of spades, 5 of hearts, 6 of diamonds, 7 of clubs, 8 of hearts, 9 of spades, 10 of diamonds, and a Jack, Queen, King, and Ace.  These cards will be used to depict whether or not a player won in a round. 
 
-**Lastly, you need a background image for the WarGameAssets Folder**
+**Lastly, you need a background image for the WarGameAssets Folder Save this image and add it to your WarGameFolder named background.png**
 ![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
 
 
@@ -49,6 +50,18 @@ You can find images of slots icons online, for example, these are the images we 
 
 Lastly, for the Assets, add an icon image for a chest, and an icon image for Poker.
 ### Now we're going to go to our EditProfileView and populate the code for users to edit their profile. 
+
+### Time to edit the EditProfileView view. But first add a file to the Models folder.
+Click Models, Select File > New > SwiftFile and name it "EditProfileModel"
+Delete prepopulated code and use this:
+`import Combine`
+
+`final class test:ObservableObject {`
+    `@Published var var1:String = ""`
+    `@Published var var2:String = ""`
+`}`
+
+
 ## Conclusion
 
 ## See Also
