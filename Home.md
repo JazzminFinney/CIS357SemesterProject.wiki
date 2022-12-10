@@ -24,14 +24,25 @@ Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftU
 
 
 ### Now we are going to add our images for this application in the Assets folder. 
-Click you assets folder, and add two folders inside. One named "SlotsGameAssets" and "WarGameAssets" This is how we populated images for the slots machine and card game.
+Click you assets folder, and add three folders inside. One named "SlotsGameAssets", "WarGameAssets", and "Avatar Icons" This is how we populated images for the slots machine and card game.
 You can find images of slots icons online, for example, these are the images we used for our three fruits inside the SlotsGameAssets folder :
 <br/>
 <img width="69" alt="Screen Shot 2022-12-09 at 6 50 43 PM" src="https://user-images.githubusercontent.com/114160320/206813320-e7161612-f6da-449d-9849-a358093672ca.png">
 <img width="72" alt="Screen Shot 2022-12-09 at 6 50 53 PM" src="https://user-images.githubusercontent.com/114160320/206813331-556e0086-f5ec-4ad9-abbf-e3f5b438abc1.png">
 <img width="88" alt="Screen Shot 2022-12-09 at 6 51 03 PM" src="https://user-images.githubusercontent.com/114160320/206813348-a2b93d49-7e30-4f6d-b6d4-3b72ab41441a.png">
+### You can find images for the Avatar Icons folder online. For example, we used some of these:
+<img width="95" alt="Screen Shot 2022-12-09 at 6 55 14 PM" src="https://user-images.githubusercontent.com/114160320/206813658-f1c7d0f6-baf8-4512-8a1f-cc2b3e6260ef.png">
+<img width="110" alt="Screen Shot 2022-12-09 at 6 55 22 PM" src="https://user-images.githubusercontent.com/114160320/206813667-a226459d-71c6-45c7-af10-ff85656139cb.png">
+### You can find images for the WarGameFolder online as well. You need a 2 of clubs, 3 of diamonds, 4 of spades, 5 of hearts, 6 of diamonds, 7 of clubs, 8 of hearts, 9 of spades, 10 of diamonds, and a Jack, Queen, King, and Ace.  These cards will be used to depict whether or not a player won in a round. 
+
+**Lastly, you need a background image for the WarGameAssets Folder**
+![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
 
 
+
+
+Lastly, for the Assets, add an icon image for a chest, and an icon image for Poker.
+### Now we're going to go to our EditProfileView and populate the code for users to edit their profile. 
 ## Conclusion
 
 ## See Also
