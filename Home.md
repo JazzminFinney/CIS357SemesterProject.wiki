@@ -42,6 +42,9 @@ You can find images of slots icons online, for example, these are the images we 
 
 ### You can find images for the WarGameFolder online as well. You need a 2 of clubs, 3 of diamonds, 4 of spades, 5 of hearts, 6 of diamonds, 7 of clubs, 8 of hearts, 9 of spades, 10 of diamonds, and a Jack, Queen, King, and Ace.  These cards will be used to depict whether or not a player won in a round. 
 
+### Now, two color sets in your asset folder. 
+One named P1 and one named Color. These color sets can be created by json folders.
+
 **Lastly, you need a background image for the WarGameAssets Folder Save this image and add it to your WarGameFolder named background.png**
 ![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
 
@@ -53,8 +56,7 @@ Lastly, for the Assets, add an icon image for a chest, and an icon image for Pok
 
 ### Time to edit the EditProfileView view. But first add a file to the Models folder.
 Click Models, Select File > New > SwiftFile and name it "EditProfileModel"
-Delete prepopulated code and use this:
-
+Delete pre-populated code and use this:
 
 
 `import Combine`
@@ -164,6 +166,8 @@ struct EditProfileView_Previews: PreviewProvider {
     }
 }
 
+
+the above code organizes the profile view into a Vertical stack inside a ZStack. The Binding functionality of SwiftUI allows users to pass tese values across the screen, in this case, profile photo, bio, status, and name are all passed from the EditProfileView to the MainContent view through their binding. You see in the last section struct EditProfileView_Previews: the EditProfileView contains those values to be passed. 
 
 ## Conclusion
 
