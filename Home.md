@@ -53,7 +53,7 @@ You can find images for the WarGameFolder online as well. You will need a 2 of c
 ### Add Color Sets in Assets Folder 
 Now, you can add color sets in the assets folder. Our color set example here is called "P1".
 
-Within the Assets folder, find the plus symbol near the bottom of the screen and select 'Color Set'. From here, you can set the various appearances to whatever color you desire using the attribute tab on the right side. In this case, the color will be set to Color(red: 0.892, green: 0.309, blue: 0.477).
+Within the Assets folder, find the plus symbol near the bottom of the screen and select 'Color Set'. From here, you can set the various appearances to whatever color you desire using the attribute tab on the right side. In this case, the color will be set to a pink-ish color, Color(red: 0.892, green: 0.309, blue: 0.477).
 
 You also need a background image for the WarGameAssets Folder so save this image and add it to your WarGameFolder named background.png
 ![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
