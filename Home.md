@@ -909,6 +909,8 @@ In this tutorial, we walked through some of the most important SwiftUI features 
 
 Additionally, the leaderboard could be further developed by integrating both Firebase and CocoaPods which would allow data to be saved, stored, and secured. By integrating these third-party components with the app, the user would then be able to actually see how they rank up against other individuals. 
 
+[GitHub Repo Link](https://github.com/JazzminFinney/CIS357SemesterProject)
+
 ## See Also
 * [SwiftUI Tutorials by Apple](https://developer.apple.com/tutorials/swiftui)
 * [SwiftUI Documentation](https://developer.apple.com/documentation/swiftui)
