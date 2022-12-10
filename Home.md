@@ -302,7 +302,7 @@ struct ContentView: View {
             }
         }.accentColor(.black)
     }
-}
+`}`
 `struct ContentView_Previews: PreviewProvider {`
     `static var previews: some View {`
         `ContentView()`
@@ -413,7 +413,11 @@ struct WarGameView: View {
     `}`
 `}`
 
+### Next Navigate to the SlotsGameView file in the Views folder
+This code populates the images for the slots with the images you chose for your fruit icons in your assets folder. Make sure that the names of the files for your fruits match the names referenced in the code to follow.
+You see in this view that the tokens are tracked here as well. This is again through the binding method of SwiftUI. @Binding var playerToken: Int
 
+In this slots game, the computer randomizes which fruits are outputted on the screen, like a normal slots game at the casino. If you get three in a row, you get two tokens. Those tokens are then passed along and added to your main ContentView. 
 
 
 
