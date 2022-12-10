@@ -12,11 +12,17 @@ Then add two folders, "Model" and "Views"
 Move the ContentView file into the Views folder. This is the initial UI for the application and where a large chunk of our code goes. 
 ### We're going to start by adding our different Views. 
 With the Views folder selected, click File > New > SwiftUI View. Name your view "EditProfileView".
+
 Next, Add the WarGameView. Select the Views folder, click File > New > SwiftUI View. Name your view "WarGameView"
+
 Next, Add the SlotsGameView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsGameView"
+
 Next, Add the LeaderboardView. Select the Views folder, click File > New > SwiftUI View. Name your view "LeaderboardView"
+
 Next, Add the WarModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "WarModalView"
+
 Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsModalView"
+
 ### Your Folder Tree Should Now Look Like This: 
 <img width="259" alt="Screen Shot 2022-12-09 at 6 42 46 PM" src="https://user-images.githubusercontent.com/114160320/206812746-5c9caa5d-d12d-45c0-92bd-fa84980d26ce.png">
 
