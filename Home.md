@@ -3,6 +3,8 @@
 ## Overview
 For our project, we focused on learning SwiftUI. Specifically, we created a Game Lobby App using SwiftUI and within this app, we showcase a user profile page, two common games, instructions for those games, and a leaderboard containing populated data.
 
+Within this tutorial, you will be able to follow along to create a Game Lobby App. The user will have the option to choose from two games. Each game has a set of instructions and they are able to earn as many tokens as they would like. The user will also have the option to customize their "player profile" where they can set a status, provide a bio description, and choose an avatar to represent them while playing. Lastly, a leaderboard will be available for viewing by all players but this currently will just contain mock data unless you are connected to a firebase. (The firebase portion will not be shown in this tutorial). 
+
 ## Getting Started
 The Game Lobby app was built using Xcode version 14.1 and our project was always run on an iPhone 14 Pro. If you have worked with Swift in the past, you will notice in the step-by-step instructions below that you will be selecting “SwiftUI” instead of “Storyboard” when creating your new Xcode project. It is important to note that your Mac should be running macOS Monterey or later in order to preview and interact with views from the canvas in Xcode. 
 
