@@ -21,15 +21,17 @@ With the Views folder selected, click File > New > SwiftUI View. Name your view 
 
 Next, Add the WarGameView. Select the Views folder, click File > New > SwiftUI View. Name your view "WarGameView"
 
-Next, Add the SlotsGameView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsGameView"
+Next, Add the SlotsGameView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsGameView".
 
-Next, Add the LeaderboardView. Select the Views folder, click File > New > SwiftUI View. Name your view "LeaderboardView"
+Next, Add the LeaderboardView. Select the Views folder, click File > New > SwiftUI View. Name your view "LeaderboardView".
 
-Next, Add the WarModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "WarModalView"
+Next, Add the WarModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "WarModalView".
 
-Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsModalView"
+Next, Add the SlotsModalView. Select the Views folder, click File > New > SwiftUI View. Name your view "SlotsModalView".
 
 ### Check Your Folder Tree
+Your project folders should look like the following image below.
+
 <img width="259" alt="Screen Shot 2022-12-09 at 6 42 46 PM" src="https://user-images.githubusercontent.com/114160320/206812746-5c9caa5d-d12d-45c0-92bd-fa84980d26ce.png">
 
 ### Add Images to the Assets Folder 
@@ -43,12 +45,13 @@ You can find images of slots icons online, for example, these are the images we 
 <img width="95" alt="Screen Shot 2022-12-09 at 6 55 14 PM" src="https://user-images.githubusercontent.com/114160320/206813658-f1c7d0f6-baf8-4512-8a1f-cc2b3e6260ef.png">
 <img width="110" alt="Screen Shot 2022-12-09 at 6 55 22 PM" src="https://user-images.githubusercontent.com/114160320/206813667-a226459d-71c6-45c7-af10-ff85656139cb.png">
 
-### You can find images for the WarGameFolder online as well. You need a 2 of clubs, 3 of diamonds, 4 of spades, 5 of hearts, 6 of diamonds, 7 of clubs, 8 of hearts, 9 of spades, 10 of diamonds, and a Jack, Queen, King, and Ace.  These cards will be used to depict whether or not a player won in a round. 
+### Find Images of Cards Online
+You can find images for the WarGameFolder online as well. You will need a 2 of clubs, 3 of diamonds, 4 of spades, 5 of hearts, 6 of diamonds, 7 of clubs, 8 of hearts, 9 of spades, 10 of diamonds, and a Jack, Queen, King, and Ace.  These cards will be used to depict whether or not a player won in a round. 
 
-### Now, two color sets in your asset folder. 
-One named P1 and one named Color. These color sets can be created by json folders.
+### Add Color Sets in Assets Folder 
+Now, you can add color sets in the assets folder. One named P1 and one named Color. These color sets can be created by JSON folders.
 
-**Lastly, you need a background image for the WarGameAssets Folder Save this image and add it to your WarGameFolder named background.png**
+**Lastly, you need a background image for the WarGameAssets Folder Save so this image and add it to your WarGameFolder named background.png**
 ![background](https://user-images.githubusercontent.com/114160320/206814003-122c8b91-c992-4cc4-80de-7c1c00319f13.jpg)
 
 
